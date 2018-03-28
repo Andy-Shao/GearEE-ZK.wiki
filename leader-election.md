@@ -1,12 +1,11 @@
-# leader election
 all of achievement base on com.github.andyshao.election package in Gear projection <a href="https://github.com/Andy-Shao/Gear">link</a>
 
-## Design
+# Design
 The Election interface has two important methods:
 * elect()
 * cancel()
 
-### elect() method
+## elect() method
 The definition of elect() method is that:
 ```java
 void elect(MasterElect elect) throws ElectionException;
@@ -41,14 +40,14 @@ The MasterElect has three methods:
 > Before the election node want to join in election group, it has to be create selfNode before.
 > The selfNode has the necessary information about this node which could use to leader election.
 
-### cancel() method
+## cancel() method
 The definition of cancel() method is that:
 ```java
 void cancel() throws ElectionException;
 ```
 After this method has been invoked, you are leaving the election group.
 
-## example
+# example
 ```java
 package com.github.andyshaox.election;
 
