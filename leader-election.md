@@ -18,18 +18,23 @@ The MasterElect has three methods:
 > ```java
 > void onMasterChange(ElectionNode master);
 > ```
+> For every election node, this method will be invoked after the new master has been elected.
+> The input ElectionNode is master node.
 
 > > onElectMembersChange() <br/>
 > The definition is that:
 > ```java
 > void onElectMembersChange(List<ElectionNode> electionNodes);
 > ```
+> For every election node, this method will be invoked after the election nodes list has changed. 
 
 > > selfNode() <br/>
 > The definition is that:
 > ```java
 > ElectionNode selfNode();
 > ```
+> Before the election node want to join in election group, it has to be create selfNode before.
+> The selfNode has the necessary information about this node which could use to leader election.
 
 ### cancel() method
 The definition of cancel() method is that:
