@@ -13,7 +13,7 @@ void elect(MasterElect elect) throws ElectionException;
 ```
 This method which is use to join in leader election structure. The only thing you need is give this method a MasterElect interface implement.
 The MasterElect has three methods:
-> > onMasterChange() <br/>
+> > <b>onMasterChange()</b> <br/>
 > The definition is that:
 > ```java
 > void onMasterChange(ElectionNode master);
@@ -23,7 +23,7 @@ The MasterElect has three methods:
 > * You are the only one who join in this election group
 > * The old master has loss connection and left the election group
 
-> > onElectMembersChange() <br/>
+> > <b>onElectMembersChange()</b> <br/>
 > The definition is that:
 > ```java
 > void onElectMembersChange(List<ElectionNode> electionNodes);
@@ -33,7 +33,7 @@ The MasterElect has three methods:
 > * There are new nodes join in election group
 > * There are old nodes has left election group
 
-> > selfNode() <br/>
+> > <b>selfNode()</b> <br/>
 > The definition is that:
 > ```java
 > ElectionNode selfNode();
@@ -46,5 +46,6 @@ The definition of cancel() method is that:
 ```java
 void cancel() throws ElectionException;
 ```
+After this method has been invoked, you are leaving the election group.
 
 ## example
