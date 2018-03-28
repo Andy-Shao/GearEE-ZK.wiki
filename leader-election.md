@@ -49,7 +49,7 @@ After this method has been invoked, you are leaving the election group.
 
 # example
 ```java
-package com.github.andyshaox.election;
+package com.github.andyshaox.zk.election;
 
 import java.io.Serializable;
 import java.util.List;
