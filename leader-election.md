@@ -19,14 +19,19 @@ The MasterElect has three methods:
 > void onMasterChange(ElectionNode master);
 > ```
 > For every election node, this method will be invoked after the new master has been elected.
-> The input ElectionNode is master node.
+> The reason why the master is changed:
+> * You are the only one who join in this election group
+> * The old master has loss connection and left the election group
 
 > > onElectMembersChange() <br/>
 > The definition is that:
 > ```java
 > void onElectMembersChange(List<ElectionNode> electionNodes);
 > ```
-> For every election node, this method will be invoked after the election nodes list has changed. 
+> For every election node, this method will be invoked after the election node list has changed. 
+> The reason why the node list is changed:
+> * There are new nodes join in election group
+> * There are old nodes has left election group
 
 > > selfNode() <br/>
 > The definition is that:
