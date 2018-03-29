@@ -1,4 +1,4 @@
-all of achievement base on com.github.andyshao.election package in Gear projection <a href="https://github.com/Andy-Shao/Gear">link</a>
+all of achievement base on <b>com.github.andyshao.distribution.election</b> package in Gear projection <a href="https://github.com/Andy-Shao/Gear">link</a>
 
 # Design
 The Election interface has two important methods:
